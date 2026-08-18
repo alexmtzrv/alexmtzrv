@@ -10,7 +10,6 @@ Currently learning, constantly improving, and probably thinking about my next pr
 
 - 🌐 Front-End Development
 - ⚡ JavaScript
-- 🏋️ Building Barbell Loader
 - ☕ Turning ideas into code
 
 Let's build something cool.
